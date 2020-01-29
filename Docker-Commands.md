@@ -4,4 +4,6 @@
 
 `docker-compose down`: Stops AND removes the containers (needed for applying changes to docker config files or node modules).
 
+`docker-compose exec paramedics-api bash`: Connect to node server from your shell.
+
 `docker-compose exec paramedics-db psql paramedics-db -U robot`: Connect to the DB from your shell. 

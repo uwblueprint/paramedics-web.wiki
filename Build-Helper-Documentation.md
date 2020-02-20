@@ -51,6 +51,6 @@ db - to access the dev postgres-db
 ```
 
 For node logs:
-`docker-compose -f "docker-compose-dev.yaml" logs --follow paramedics-web_paramedics-api_1`
+`docker-compose -f "docker-compose-dev.yaml" logs --follow paramedics-api`
 #### Note:
 If you want to extend any of the commands, let me know! Feel free to optimize it and make it more customizatiable :D

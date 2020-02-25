@@ -1,8 +1,9 @@
 #### To build the program:
-
+run
 ```bash
 make optimal
 ```
+in ./build/builder/ directory
 
 #### To run the program:
 There are multiple options to run for the program. If you are not running with the flag `-h` or `-v`, then the `-e` (stands for execute) flag is mandatory.

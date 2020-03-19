@@ -37,11 +37,14 @@ For both `dev` and `prod` mode, these are available:
 
 ```
 build - build the images from scratch
-rebuild - stop the containers, rebuild the images from scratch, and then run the containers.
+rebuild - stop the containers, rebuild the images from scratch, and then run the containers
+rebuild-hard - same as rebuild but rebuilds without cached images
+rm-volume - stops and removes containers
 run - run (up) the containers
 stop - stop the containers
 status - see the current status of docker containers
 images - see all the images active in docker
+logs - tail node logs
 ```
 
 For `dev` mode only, these are available:
@@ -51,7 +54,5 @@ shell - to access the dev container shell
 db - to access the dev postgres-db
 ```
 
-For node logs:
-`docker-compose -f "docker-compose-dev.yaml" logs --follow paramedics-api`
 #### Note:
-If you want to extend any of the commands, let me know! Feel free to optimize it and make it more customizatiable :D
+If you want to extend any of the commands, let me know! Feel free to optimize it and make it more customizable :D

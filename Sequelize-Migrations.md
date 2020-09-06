@@ -13,9 +13,3 @@ sequelize db:seed:all - runs all seeders
 sequelize db:seed:undo:all - runs all seeders
 sequelize seed:generate --name [new_seeder] - create a new seeder file
 ```
-
-### Notes
-Each migration file should only contain a single schema change
-* Sequelize does not properly support transactions within migrations - https://github.com/sequelize/sequelize/issues/7902
-* Because of this, if we have multiple schema changes in a single migration and it fails midway, the executed changes are not rolled back but sequelize recognizes that the migration wasn't successfully run - when you try to run the same migration again, the previously executed changes will try to run again, which will most likely cause an error
-* By breaking down our migrations with a single change in each, these changes can be rolled back if something goes wrong when running migrations
